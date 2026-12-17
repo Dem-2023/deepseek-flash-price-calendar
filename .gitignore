@@ -1,0 +1,15 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Dependencies and logs
+node_modules/
+*.log
+npm-debug.log*
+pnpm-debug.log*

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek Flash price calendar",
+    "description": "Shows a weekly DeepSeek V4.1 Flash token-pricing calendar above the composer. Peak hours in mainland China are red and cost twice as much; all other hours, weekends, and Chinese public holidays are green and cost half as much. Hover any hour, or press Tab and use the arrow keys to focus one, to see that hour in Beijing and Moscow time. The plugin adds only a UI element, makes no network requests, and does not change model settings. Chinese holidays are included for 2026–2027; pricing was verified against the official pricing page on 15 December 2026."
+  }
+}

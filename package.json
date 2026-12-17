@@ -1,0 +1,45 @@
+{
+  "name": "@local/deepseek-flash-price-calendar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shows the official DeepSeek V4.1 Flash peak/off-peak token-pricing calendar above the composer, with Beijing and Moscow times on hover.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dem-2023/deepseek-flash-price-calendar.git"
+  },
+  "homepage": "https://github.com/Dem-2023/deepseek-flash-price-calendar#readme",
+  "bugs": {
+    "url": "https://github.com/Dem-2023/deepseek-flash-price-calendar/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

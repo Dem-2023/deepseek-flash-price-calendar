@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-flash-price-calendar
+      name: '@local/deepseek-flash-price-calendar'
